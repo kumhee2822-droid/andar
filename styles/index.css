@@ -1,0 +1,26 @@
+#wrap {}
+#wrap main {}
+#wrap main .hero{
+    background-image: url(../images/hero.png);
+    width: 100%; min-height: 892px;
+    background-size: cover;
+}
+#wrap main .new_item_wrap {}
+#wrap main section .s_title {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 15px;
+}
+#wrap main section .s_title .txt {}
+#wrap main section .s_title .txt h1 {
+    font-size: 1.75rem; font-weight: 600;
+    margin-bottom: 10px;
+}
+#wrap main section .s_title .txt p {
+}
+#wrap main section .s_title .more {
+    color: #C86733;
+    float: right;
+}
+#wrap main .new_item_wrap .n_i_list {}

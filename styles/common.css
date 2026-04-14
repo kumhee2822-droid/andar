@@ -1,0 +1,65 @@
+#wrap {}
+#wrap header {
+    width: 100%;
+    padding: 0 80px;
+    height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position:fixed;
+}
+#wrap header h1 {}
+#wrap header h1 a {}
+#wrap header nav {}
+#wrap header nav .gnb {
+    display: flex;
+    gap: 50px;
+}
+#wrap header nav .gnb li {}
+#wrap header nav .gnb li a {color: #fff;}
+#wrap header .lnb {
+    display: flex;
+    gap:16px
+}
+#wrap header .lnb li {}
+#wrap header .lnb li a {}
+#wrap main section {
+    width: 1440px;
+    margin: 0 auto;
+    padding: 90px 0;
+}
+.item_list {
+    display: flex;
+    gap: 20px;
+}
+.item_list .list {}
+.item_list .list .thum {
+    display: block;
+    height: 459px;
+    width: 345px;
+    overflow: hidden;
+}
+.item_list .list .thum img {width: 100%;}
+.item_list .list .item_info{margin-top: 10px;}
+.item_list .list .item_info .title_price{}
+.item_list .list .item_info .title_price h2 {
+    font-weight: 500;
+}
+.item_list .list .item_info .title_price .price {
+    margin: 8px 0;
+}
+.item_list .list .item_info .title_price .price p del {
+    font-size: 0.88rem;
+    color: #aaa;
+}
+.item_list .list .item_info .title_price .price p {
+    margin: 3px 0 0;
+}
+.item_list .list .item_info .title_price .price p span {
+    font-size: 1.13rem; font-weight: 600;
+}
+.item_list .list .item_info .title_price .price p .sale {
+    color: #C86733;
+}
+.item_list .list .item_info .review {}
+.item_list .list .item_info .wish {float: right;}
