@@ -40,25 +40,27 @@
     overflow: hidden;
 }
 .item_list .list .thum img {width: 100%;}
-.item_list .list .item_info{margin-top: 10px;}
-.item_list .list .item_info .title_price{}
-.item_list .list .item_info .title_price h2 {
+.item_info{
+    margin-top: 10px;
+}
+.item_info .title_price{}
+.item_info .title_price h2 {
     font-weight: 500;
 }
-.item_list .list .item_info .title_price .price {
+.item_info .title_price .price {
     margin: 8px 0;
 }
-.item_list .list .item_info .title_price .price p del {
+.item_info .title_price .price p del {
     font-size: 0.88rem;
     color: #aaa;
 }
-.item_list .list .item_info .title_price .price p {
+.item_info .title_price .price p {
     margin: 3px 0 0;
 }
-.item_list .list .item_info .title_price .price p span {
+.item_info .title_price .price p span {
     font-size: 1.13rem; font-weight: 600;
 }
-.item_list .list .item_info .title_price .price p .sale {
+.item_info .title_price .price p .sale {
     color: #C86733;
 }
 .item_list .list .item_info .review {}

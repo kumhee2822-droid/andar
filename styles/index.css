@@ -6,21 +6,191 @@
     background-size: cover;
 }
 #wrap main .new_item_wrap {}
-#wrap main section .s_title {
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    margin-bottom: 15px;
+/* 메인 공통 (섹션타이틀, 더보기 버튼) ------------------------------------- */
+.s_title {
+    margin-bottom: 20px;
 }
-#wrap main section .s_title .txt {}
-#wrap main section .s_title .txt h1 {
+.s_title .txt {}
+.s_title .txt h1 {
     font-size: 1.75rem; font-weight: 600;
     margin-bottom: 10px;
 }
-#wrap main section .s_title .txt p {
+.s_title .txt p {
 }
-#wrap main section .s_title .more {
-    color: #C86733;
-    float: right;
+.more_btn {
+    margin-top: 60px;
+    display: block;
+    width: 100%;
+    text-align: center;
 }
-#wrap main .new_item_wrap .n_i_list {}
+.more_btn > a  {
+    display: inline-block;
+    border: 1px solid #d9d9d9; border-radius: 30px;
+    color: #7d7d7d;
+    font-size: 0.88rem;
+    width: 200px; height: 50px;
+    text-align: center; line-height: 50px;
+}
+/* 1. 신상품----------------------------------------------------- */
+#wrap main .new_item_wrap .n_i_list {
+    display: flex; flex-flow: row wrap;
+    gap: 50px 20px;
+}
+/* 2. 뮤즈 : 전지현 화보룩 ---------------------------------------- */
+#wrap main .muse_wrap {
+    background: linear-gradient(rgba(223,223,223,0), #FFEAE1);
+}
+#wrap main .muse_wrap > section {}
+#wrap main .muse_wrap > section .muse_content {}
+#wrap main .muse_wrap > section .muse_content .ms_swiper {}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper {}
+#wrap main .muse_wrap > section .muse_content > .ms_swiper > .swiper-wrapper > .swiper-slide{
+    display: grid;
+    grid-template-areas: 
+    "ms_img ms_info"
+    "ms_img ms_item"
+    ;
+    gap: 80px 60px;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_img {
+    background-image: url(../images/ms01.jpg);
+    background-position: center; background-size: cover;
+    width: 546px; height: 727px;
+    grid-area:ms_img;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_info {
+    grid-area:ms_info;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_info h1 {
+    font-size: 2rem;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_info .txt {}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_info .txt span:first-child{
+    font-size: 1.25rem;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_info .txt span{
+    display: block;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_info .more_btn{}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .ms_slide1 {}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list {
+    grid-area:ms_item;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper {}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper{}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper{}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper .swiper-slide {}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper .swiper-slide .thum {
+    width: 260px; height: 261px; overflow: hidden; display: block;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper .swiper-slide .thum img {width: 100%;}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper .swiper-slide .color{
+    display: flex; flex-flow: row nowrap;
+    align-items: center; gap: 5px;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper .swiper-slide .color span {
+    font-size: 0.88rem; color: #aaa;
+}
+#wrap main .muse_wrap > section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper-wrapper .swiper-slide .color .color_chip {
+    width: 20px; height: 20px; display: inline-block;
+    border-radius: 50%; background-color: #F8FCFF; border: 1px solid #aaa;
+}
+#wrap main .muse_wrap section .muse_content .ms_swiper .swiper-wrapper .swiper-slide .ms_item_list .ms_item_swiper .swiper_wrapper .slide1 {
+    width: 260px;
+}
+/* ------------------------------3. 띠배너 */
+#wrap main .line_bnr{
+    width: 100%; height: 220px;
+    background-image: url(../images/line_bnr.png);
+    background-size: cover; background-position: center;
+}
+#wrap main .line_bnr .content {
+    display: flex; justify-content: space-between;
+    align-items: center; height: 100%; width: 1440px;
+    margin: 0 auto;
+}
+#wrap main .line_bnr .content .txt {}
+#wrap main .line_bnr .content .txt p {color: #fff; line-height: 2;}
+#wrap main .line_bnr .content .txt h2 { font-size: 2rem; color: #fff;}
+#wrap main .line_bnr .content img {width: 155px;}
+/* 4. 운동별추천 ------------------------------------------------ */
+#wrap main .activity {
+    padding: 140px 0;
+}
+#wrap main .activity .s_title {}
+#wrap main .activity .s_title .txt {text-align: center; margin: 0 auto;}
+#wrap main .activity .item_teb {
+    text-align: center; margin: 20px 0 30px;
+    display: flex; gap: 5px; justify-content: center;
+}
+#wrap main .activity .item_teb > a.active {
+    border: 1px solid #C86733; color: #C86733;
+    font-weight: 700;
+}
+#wrap main .activity .item_teb > a {
+    display: inline-block;
+    padding: 8px 20px; border: 1px solid #d9d9d9; border-radius: 30px;
+    color: #7d7d7d;
+}
+#wrap main .activity .atv_swiper {}
+#wrap main .activity .atv_swiper .item_list {}
+#wrap main .activity .atv_swiper .item_list .list {}
+/* 5. 룩북 ------------------------------------------------ */
+#wrap main .look_wrap {background: #684836;}
+#wrap main .look_wrap section .s_title .txt h1,
+#wrap main .look_wrap section .s_title .txt p {
+    color: #fff;
+}
+#wrap main .look_wrap section .look_content {
+    display: flex; gap: 20px;
+}
+#wrap main .look_wrap section .look_content .look_list {}
+#wrap main .look_wrap section .look_content .look_list > .thum {position: relative;}
+#wrap main .look_wrap section .look_content .look_list > .thum .img {
+    width: 346px; height: 515px; overflow: hidden;
+    margin-bottom: 10px; display: block;
+}
+#wrap main .look_wrap section .look_content .look_list .thum > .img > img {width: 100%;}
+#wrap main .look_wrap section .look_content .look_list .thum .plus {
+    width: 34px; height: 34px; border-radius: 50%; background-color: rgba(200,103,51,0.6);
+    color: #fff; text-align: center; line-height: 34px;
+    position: absolute; left: 50px; top:195px;
+}
+#wrap main .look_wrap section .look_content .look_list > p{
+    color: #fff;
+}
+#wrap main .kwd_event {
+    display: flex; gap: 41px;
+}
+#wrap main .kwd_event .kwd{width: 100%;}
+#wrap main .kwd_event .kwd_content {}
+#wrap main .kwd_event .kwd_content .kwd_list{
+    padding: 25px 20px;
+    border-bottom: 1px solid #d9d9d9;
+}
+#wrap main .kwd_event .kwd_content .kwd_list .txt{}
+#wrap main .kwd_event .kwd_content .kwd_list .txt span{}
+#wrap main .kwd_event .kwd_content .kwd_list .kwd_list_item {}
+#wrap main .kwd_event .kwd_content .kwd_list .kwd_list_item li {}
+#wrap main .kwd_event .kwd_content .kwd_list .kwd_list_item li h2 {}
+#wrap main .kwd_event .event {}
+#wrap main .kwd_event .event .event_bnr{
+    width: 710px; height: 285px;
+    background-position: center; background-size: cover;
+}
+#wrap main .kwd_event .event .event1 {
+    background-image: url(../images/evt_bnr1.png);
+}
+#wrap main .kwd_event .event .event2 {
+    background-image: url(../images/evt_bnr2.png);
+}
+#wrap main .kwd_event .event .event_bnr h2 {
+    font-size: 1.75rem;
+    color: #fff;
+    line-height: 1.2;
+    font-weight: 600;
+}
+#wrap main .kwd_event .event .event_bnr p {
+    color: #fff;
+    line-height: 1.7;
+}
