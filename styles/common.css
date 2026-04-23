@@ -7,8 +7,18 @@
     align-items: center;
     justify-content: space-between;
     position:fixed;
+    z-index: 100;
 }
-#wrap header h1 {}
+#wrap header.scroll {
+    background: #fff;
+}
+#wrap header.scroll .logo_color{display: block;}
+#wrap header.scroll .logo_white{display: none;}
+#wrap header.scroll nav .gnb li a {
+    color: #000;
+}
+#wrap header .logo_white {}
+#wrap header .logo_color {display: none;}
 #wrap header h1 a {}
 #wrap header nav {}
 #wrap header nav .gnb {
@@ -23,8 +33,8 @@
 }
 #wrap header .lnb li {}
 #wrap header .lnb li a {}
-#wrap main section {
-    width: 1440px;
+#wrap main section, #wrap footer section {
+    max-width: 1440px;
     margin: 0 auto;
     padding: 90px 0;
 }

@@ -13,4 +13,14 @@ const atvSlide = new Swiper (atvSwiper,{
         pauseOnMouseEnter:true, //마우스가 올라오면 일시정지
         disableOnInteraction:true, //마우스 상호적용 후에 멈출건지, 움직일건지(기본)(false)옵션
     },
+    breakpoints:{
+        0 : {slidesPerView:1.5,},
+        640:{slidesPerView:2.5,}, //640이상일 때
+        800:{
+            slidesPerView:4.5,
+        }, // 768이상일 때
+        1440:{
+            slidesPerView:5.5,
+        }, // 1024이상일 때
+    },
 })
